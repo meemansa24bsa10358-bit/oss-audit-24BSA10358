@@ -1,0 +1,4 @@
+--------------------------------
+Open Source Manifesto
+--------------------------------
+I use git. For me, freedom means freedom to learn. I would like to build a usefull app and share it with everyone.
